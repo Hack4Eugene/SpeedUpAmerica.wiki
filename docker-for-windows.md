@@ -12,7 +12,7 @@ The solution for this is to use [Docker Toolbox]((https://www.isumsoft.com/it/ho
 
 Recommended solution is to upgrade Windows 10 Pro, however [using older versions is possible](https://www.youtube.com/watch?v=cLE7ewk8HWU).
 
-## Use
+## Docker Toolbox Use
 
-* Disable hyper v in win 10
+* Disable Hyper V in Win 10 if needed
 * Install [Docker Toolbox Docs](https://docs.docker.com/toolbox/toolbox_install_windows/) - [Docker toolbox download](https://github.com/docker/kitematic)
