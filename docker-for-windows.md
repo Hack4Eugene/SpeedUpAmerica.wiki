@@ -1,0 +1,18 @@
+# Docker on Win 10 Home or Below
+
+## About
+
+[Docker for Win 10 Pro](https://docs.docker.com/docker-for-windows/install/) generally works fine out of the box.
+
+With other version this is less the norm.
+
+Docker uses hyper v and Win 10 home and below do not meet the requirements for the current docker client.
+
+The solution for this is to use [Docker Toolbox]((https://www.isumsoft.com/it/how-to-enable-or-disable-hyper-v-in-windows-10/)) (deprecated) and disabling hyper v in Win 10 (which uses Oracle Virtual Box instead of Hyper-V).
+
+Recommended solution is to upgrade Windows 10 Pro, however [using older versions is possible](https://www.youtube.com/watch?v=cLE7ewk8HWU).
+
+## Use
+
+* Disable hyper v in win 10
+* Install [Docker Toolbox Docs](https://docs.docker.com/toolbox/toolbox_install_windows/) [Docker toolbox download](https://github.com/docker/kitematic)
