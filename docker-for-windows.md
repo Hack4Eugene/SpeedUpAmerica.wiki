@@ -6,9 +6,9 @@
 
 With other version this is less the norm.
 
-Docker uses hyper v and Win 10 home and below do not meet the requirements for the current docker client.
+Docker uses Hyper V and Win 10 home and below do not meet the requirements for the current docker client.
 
-The solution for this is to use [Docker Toolbox]((https://www.isumsoft.com/it/how-to-enable-or-disable-hyper-v-in-windows-10/)) (deprecated) and disabling hyper v in Win 10 (which uses Oracle Virtual Box instead of Hyper-V).
+The solution for this is to use [Docker Toolbox]((https://www.isumsoft.com/it/how-to-enable-or-disable-hyper-v-in-windows-10/)) (deprecated) and disabling Hyper V in Win 10 (which uses Oracle Virtual Box instead of Hyper-V).
 
 Recommended solution is to upgrade Windows 10 Pro, however [using older versions is possible](https://www.youtube.com/watch?v=cLE7ewk8HWU).
 
