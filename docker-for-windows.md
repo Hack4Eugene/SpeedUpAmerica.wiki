@@ -15,4 +15,4 @@ Recommended solution is to upgrade Windows 10 Pro, however [using older versions
 ## Use
 
 * Disable hyper v in win 10
-* Install [Docker Toolbox Docs](https://docs.docker.com/toolbox/toolbox_install_windows/) [Docker toolbox download](https://github.com/docker/kitematic)
+* Install [Docker Toolbox Docs](https://docs.docker.com/toolbox/toolbox_install_windows/) - [Docker toolbox download](https://github.com/docker/kitematic)
