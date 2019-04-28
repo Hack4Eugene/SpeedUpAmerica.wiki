@@ -16,3 +16,4 @@ Recommended solution is to upgrade Windows 10 Pro, however [using older versions
 
 * Disable Hyper V in Win 10 if needed
 * Install [Docker Toolbox Docs](https://docs.docker.com/toolbox/toolbox_install_windows/) - [Docker toolbox download](https://download.docker.com/win/stable/DockerToolbox.exe)
+* Check Docker version in command with `docker ` to be sure docker toolbox is installed. 
