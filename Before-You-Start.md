@@ -24,13 +24,13 @@ This the current stack for development and may change. The project is not at a p
 
 ## Before you code
 
-Review the CONTRIBUTING doc: https://github.com/Hack4Eugene/SpeedUpAmerica/blob/master/CONTRIBUTING.md
+Review the CONTRIBUTING [doc](https://github.com/Hack4Eugene/SpeedUpAmerica/blob/master/CONTRIBUTING.md)
 
 It is important to know a few things about this project.
 
-1. This is a fork of an exisiting project. this team is not able to help with that repo at this time. See orginial repo: Lice Example: https://www.speeduplouisville.com/
+1. This is a fork of an existing project. this team is not able to help with that repo at this time. See orginial repo: Live Example: https://www.speeduplouisville.com/
 
-2. This project is a team project first. Check out the current projects [here](https://github.com/Hack4Eugene/SpeedUpAmerica/projects) to see the [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues being worked on). If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
+2. This project is team first. Check out the current team projects[here](https://github.com/Hack4Eugene/SpeedUpAmerica/projects) also see the [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues being worked on). Contributors should be ready to work with a team. If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
 
 3. Understand the milestones. While things like rebuilds and refactors are great, if they are not in the current milestone it might not be time for those or other features yet.
 
@@ -50,9 +50,9 @@ Story points are a unit of measure for expressing an estimate of the overall eff
 
 
 
-## Various Reference Links
+### Various Reference Links
 
-* Original Google Doc detailing tech challenges:* https://docs.google.com/document/d/17NITV1HQCGGyqMRWvrxYkXYlvcYc4a3FT4taGSM71MQ
+* https://docs.google.com/document/d/17NITV1HQCGGyqMRWvrxYkXYlvcYc4a3FT4taGSM71MQ
 
 * https://paper.dropbox.com/doc/SpeedUpAmerica-Big-Rocks-c1sMe5n0iXr2fkc7d3K0T
 
