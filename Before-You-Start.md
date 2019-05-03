@@ -5,7 +5,7 @@ First this, thank you for wanting to help on this project and bringing your skil
 
 ## About
 
-This is a continuation from an [existing project](https://github.com/louisvillemetro-innovation/SpeedUpYourCity). Feel free to explore that project, just be aware this team is working on this repo first and may not be able to provide information of the previous incarnation. For info on the previous repo please contact them. The previous repo has many issues including deprecated data sources and page load issues. Understanding the gem [turbo links](https://github.com/turbolinks/turbolinks) will help with the previous repo as this is used for page loads.
+This is a continuation from an [existing project](https://github.com/louisvillemetro-innovation/SpeedUpYourCity). Feel free to explore that project, just be aware this team is working on this repo first and may not be able to provide information of the previous incarnation. For info on the previous repo please contact them. The previous repo has many issues including deprecated data sources and page load issues. Understanding the gem [turbo links](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Page-loads) will help with the previous repo as this is used for page loads.
 
 ## Set up
 
