@@ -1,5 +1,16 @@
 Welcome to the SpeedUpAmerica wiki!
 
+# Getting Started
+
+Check out the menu to the left, particularly the "Before You Start" section for information that will help you ramp up, get into the code, and get working. Feel free to visit speedupamerica.com to see the live site and ask questions wherever you can. 
+
+
+If you are a contributor to this project and encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible. 
+
+We do have some organization outside of GH in terms of issue priority and phasing -- if you'd like more information about that, please contact us or message below for links to our slack and any other avenues of communication we may have. 
+
+
+
 # About
 The goal of this project is to increase awareness of inequities in speed and quality of internet provided to everyone in the US. 
 
@@ -18,13 +29,4 @@ We plan on working on this in three phases:
 3. US release
 
 Assuredly, we will have lots of work in each of these phases and we'll break these down into bite size work increments. 
-
-# Getting Started
-
-Check out the menu to the left, particularly the "Before You Get Started" section for information that will help you ramp up, get into the code, and get working. Feel free to visit speedupamerica.com to see the live site and ask questions wherever you can. 
-
-
-If you are a contributor to this project and encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible. 
-
-We do have some organization outside of GH in terms of issue priority and phasing -- if you'd like more information about that, please contact us or message below for links to our slack and any other avenues of communication we may have. 
 
