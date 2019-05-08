@@ -12,6 +12,8 @@ The solution for this is to use [Docker Toolbox]((https://www.isumsoft.com/it/ho
 
 Recommended solution is to upgrade Windows 10 Pro, however [using older versions is possible](https://www.youtube.com/watch?v=cLE7ewk8HWU).
 
+Another option is to use linux. [Create a bootable usb drive](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0)
+
 ## Get Docker
 * [Docker for Win 10 Pro](https://docs.docker.com/docker-for-windows/install/)
 
