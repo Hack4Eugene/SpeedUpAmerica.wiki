@@ -30,13 +30,13 @@ It is important to know a few things about this project.
 
 1. This is a fork of an existing project. this team is not able to help with that repo at this time. See original repo: Live Example: https://www.speeduplouisville.com/
 
-2. This project is team first. Check out the current team projects [here](https://github.com/Hack4Eugene/SpeedUpAmerica/projects) also see the [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues being worked on). Contributors should be ready to work with a team. If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
+2. This project is team first. Check out the current team projects [here](https://github.com/Hack4Eugene/SpeedUpAmerica/projects) also see the [issues being worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues). Contributors should be ready to work with a team. If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
 
 3. Understand the milestones. While things like rebuilds and refactors are great, if they are not in the current milestone it might not be time for those or other features yet.
 
-4. Open [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues). Should there be a great feature this project needs please open a detailed issue. This can be then added to a mile stone.
+4. Open [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues). Should there be a great feature this project needs please open a detailed issue. This can be then added to a milestone.
 
-5. Pull Requests should start as an issue. To save you and everyone time please be sure to start an issue and get it attached to a mile stone before any Pull Requests are made.
+5. Pull Requests should start as an issue. To save you and every one time please be sure to start an issue and get it attached to a milestone before any Pull Requests are made.
 
 
 ## Story Points 
