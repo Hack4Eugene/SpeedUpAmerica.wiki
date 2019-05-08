@@ -58,6 +58,6 @@ Story points are a unit of measure for expressing an estimate of the overall eff
 
 * https://www.linkedin.com/company/speed-up-america/about/
 
-* also see the [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues being worked on).
+* also see the [issues being worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues).
 
 
