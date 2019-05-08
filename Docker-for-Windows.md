@@ -4,15 +4,15 @@
 
 [Docker for Win 10 Pro](https://docs.docker.com/docker-for-windows/install/) generally works fine out of the box.
 
-With other version this is less the norm.
+With other versions, this is less the norm.
 
-Docker uses Hyper V and Win 10 home and previous versions of windows do not meet the requirements for the current Docker client. [Check your version doc](https://support.microsoft.com/en-us/help/13443/windows-which-operating-system).
+Docker uses Hyper-V and Win 10 home and previous versions of windows do not meet the requirements for the current Docker client. [Check your version doc](https://support.microsoft.com/en-us/help/13443/windows-which-operating-system).
 
 The solution for this is to use [Docker Toolbox]((https://www.isumsoft.com/it/how-to-enable-or-disable-hyper-v-in-windows-10/)) (deprecated) and disabling Hyper V in Win 10 (which uses Oracle Virtual Box instead of Hyper-V).
 
-Recommended solution is to upgrade Windows 10 Pro, however [using older versions is possible](https://www.youtube.com/watch?v=cLE7ewk8HWU).
+The recommended solution is to upgrade Windows 10 Pro, however [using older versions is possible](https://www.youtube.com/watch?v=cLE7ewk8HWU).
 
-Another option is to use linux. [Create a bootable usb drive](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0)
+Another option is to use Linux. [Create a bootable USB drive](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows#0)
 
 ## Get Docker
 * [Docker for Win 10 Pro](https://docs.docker.com/docker-for-windows/install/)
