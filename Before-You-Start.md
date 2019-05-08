@@ -28,9 +28,9 @@ Review the CONTRIBUTING [doc](https://github.com/Hack4Eugene/SpeedUpAmerica/blob
 
 It is important to know a few things about this project.
 
-1. This is a fork of an existing project. this team is not able to help with that repo at this time. See orginial repo: Live Example: https://www.speeduplouisville.com/
+1. This is a fork of an existing project. this team is not able to help with that repo at this time. See original repo: Live Example: https://www.speeduplouisville.com/
 
-2. This project is team first. Check out the current team projects[here](https://github.com/Hack4Eugene/SpeedUpAmerica/projects) also see the [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues being worked on). Contributors should be ready to work with a team. If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
+2. This project is team first. Check out the current team projects [here(https://github.com/Hack4Eugene/SpeedUpAmerica/projects) also see the [https://github.com/Hack4Eugene/SpeedUpAmerica/issues](issues being worked on). Contributors should be ready to work with a team. If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
 
 3. Understand the milestones. While things like rebuilds and refactors are great, if they are not in the current milestone it might not be time for those or other features yet.
 
