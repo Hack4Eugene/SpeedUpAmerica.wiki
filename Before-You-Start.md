@@ -46,7 +46,9 @@ What are story points??
 Story points are a unit of measure for expressing an estimate of the overall effort that will be required to fully implement a product backlog item or any other piece of work.
 
 * One ticket at a time maximum per person (not all tickets will have story points)
-* Tickets taken for points will have deadlines attached
+* Tickets taken for points should be completed in 7 days.
+* 1 story point = $100
+* If you earn $600 or more, a 1099 will be issued.
 
 
 
