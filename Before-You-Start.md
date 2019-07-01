@@ -18,9 +18,7 @@ The project is set up using a multiple technologies. These are subject to change
 * GeoCoordinates
 * MySQL
 
-Depending on how you are looking to contribute and what milestones the project is at, the project may have some work needed in these technologies or new ones.
-
-This the current stack for development and may change. The project is not at a place to leave any of these technologies just yet.
+Depending on how you are looking to contribute and what milestones the project is at, the project may have some work needed in these technologies or new ones. This the current stack, a roadmap to a new stack has been mapped out.
 
 ## Before you code
 
