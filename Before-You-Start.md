@@ -34,7 +34,7 @@ It is important to know a few things about this project.
 
 3. Understand the milestones. While things like rebuilds and refactors are great, if they are not in the current milestone it might not be time for those or other features yet.
 
-4. Open [https://github.com/Hack4Eugene/SpeedUpAmerica/issues/new/choose](issues). Should there be a great feature this project needs please open a detailed issue. This can be then added to a milestone.
+4. Open [a new issue](https://github.com/Hack4Eugene/SpeedUpAmerica/issues/new/choose). Should there be a great feature this project needs please open a detailed issue. This can be then added to a milestone.
 
 5. Pull Requests should start as an issue. To save you and every one time please be sure to start an issue and get it attached to a milestone before any Pull Requests are made.
 
