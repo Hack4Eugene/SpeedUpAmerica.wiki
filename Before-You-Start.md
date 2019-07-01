@@ -50,12 +50,15 @@ Story points are a unit of measure for expressing an estimate of the overall eff
 
 ### Various Reference Links
 
-* https://docs.google.com/document/d/17NITV1HQCGGyqMRWvrxYkXYlvcYc4a3FT4taGSM71MQ
+* A high level technology roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--AgGU0KS7_xczJfUJaK2qWlFWAg-i3HsHg4UYWjHzXm2hvn62
 
-* https://paper.dropbox.com/doc/SpeedUpAmerica-Big-Rocks-c1sMe5n0iXr2fkc7d3K0T
+* More granular feature mapping https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgHuqwDQE_~LldpRU14XGZt2Ag-cVE5rWVEqKfjk5HYUuHzN
 
-* https://www.linkedin.com/company/speed-up-america/about/
+* Infrastructure overview https://paper.dropbox.com/doc/SpeedUpAmerica-Infrastructure--AgH4n7AoAjWIVPWBG5lD8qcaAg-q14UbYbhzyEM6mqaiN05d
 
-* also see the [issues being worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues).
+* SpeedUpAmerica is on Linkedin https://www.linkedin.com/company/speed-up-america/about/
+
+* SpeedUpAmerica is on Facebook https://www.facebook.com/Speed-Up-America-416927695803950/
+
 
 
