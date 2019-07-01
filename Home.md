@@ -24,7 +24,7 @@ In the end, we believe this tool will give us the most accurate on the ground da
  
 The goal of this project is to increase awareness of inequities in speed and quality of internet provided to everyone in the US. If you have questions about anything, please join the conversation. We very much appreciate any feedback, help, or conversation. 
 
-We plan on working on this project in three phases:
+We plan on working on this project in four phases:
 
 1. Lane County Release (COMPLETED)
 2. Oregon Release (COMPLETED)
