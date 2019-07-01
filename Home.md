@@ -1,5 +1,7 @@
 Welcome to the SpeedUpAmerica wiki!
 
+SpeedUpAmerica aims to provide on the ground truth about the Internet in America. Our national broadband map provides transparency: real Internet speeds received, actual prices paid, and level of service experienced.
+
 # Getting Started
 
 Check out the menu to the left, particularly the "Before You Start" section for information that will help you ramp up, get into the code, and get working. Feel free to visit speedupamerica.com to see the live site and ask questions wherever you can. 
