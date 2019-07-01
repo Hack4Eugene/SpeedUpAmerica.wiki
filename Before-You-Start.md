@@ -52,7 +52,7 @@ Story points are a unit of measure for expressing an estimate of the overall eff
 
 * A high level technology roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--AgGU0KS7_xczJfUJaK2qWlFWAg-i3HsHg4UYWjHzXm2hvn62
 
-* More granular feature mapping https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgHuqwDQE_~LldpRU14XGZt2Ag-cVE5rWVEqKfjk5HYUuHzN
+* More granular feature roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgHuqwDQE_~LldpRU14XGZt2Ag-cVE5rWVEqKfjk5HYUuHzN
 
 * Infrastructure overview https://paper.dropbox.com/doc/SpeedUpAmerica-Infrastructure--AgH4n7AoAjWIVPWBG5lD8qcaAg-q14UbYbhzyEM6mqaiN05d
 
