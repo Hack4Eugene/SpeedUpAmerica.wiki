@@ -4,7 +4,7 @@ SpeedUpAmerica aims to provide on the ground truth about the Internet in America
 
 # Getting Started
 
-Check out the menu to the left, particularly the "Before You Start" section for information that will help you ramp up, get into the code, and get working. Feel free to visit speedupamerica.com to see the live site and ask questions wherever you can. 
+Check out the menu to the right, particularly the "Before You Start" section for information that will help you ramp up, get into the code, and get working. Feel free to visit speedupamerica.com to see the live site and ask questions wherever you can. 
 
 
 If you are a contributor to this project and encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible. 
