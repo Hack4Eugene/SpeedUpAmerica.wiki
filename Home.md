@@ -14,20 +14,20 @@ We do have some organization outside of GH in terms of issue priority and phasin
 
 
 # About
-The goal of this project is to increase awareness of inequities in speed and quality of internet provided to everyone in the US. 
+It is easy to speculate about what areas of our community have slow internet access, but without the data, it’s nearly impossible to know who is getting good, reliable service and where opportunities exist for improvement. Accurate information on the availability of Internet Service Providers, actual prices paid, and real speeds received is very hard to come by. There is a lack of real data and information about underserved areas. This is where communities in Oregon and throughout the nation need help.
 
-Our project has three primary goals:
+In partnership with US Ignite, this effort works to advance the technology that was originally built in Louisville Kentucky that helped that city’s digital inclusion efforts, and make it available to all cities and rural communities across America.
 
-1. Acquire Data related to internet speed
-2. Display a map of the aforementioned data
-3. Increase awareness about our cause and encourage conversations about digital inclusion in all communities. 
+The envisioned solution combines crowdsourced internet speed test results with a map of the entire United States that is filterable by state, zip code, census tract, and other statistical boundaries.
 
-All of the things that we work on should be in service of the above. If you are working on this project, ensure that what you're doing is in service of these goals! If you have questions about anything, please join the conversation. We very much appreciate any feedback, help, or conversation. 
+In the end, we believe this tool will give us the most accurate on the ground data about what is actually happening in terms of Internet connectivity across America. And, it can serve as a starting point for conversations between neighbors, elected officials, and Internet service providers. 
+ 
+The goal of this project is to increase awareness of inequities in speed and quality of internet provided to everyone in the US. If you have questions about anything, please join the conversation. We very much appreciate any feedback, help, or conversation. 
 
-We plan on working on this in three phases:
+We plan on working on this project in three phases:
 
-1. Lane County Release
-2. Oregon Release
+1. Lane County Release (COMPLETED)
+2. Oregon Release (COMPLETED)
 3. WE ARE HERE >> Washington and Idaho Release 
 4. Additional state by state Release
 
