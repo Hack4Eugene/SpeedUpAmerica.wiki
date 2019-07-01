@@ -28,7 +28,8 @@ We plan on working on this in three phases:
 
 1. Lane County Release
 2. Oregon Release
-3. US release
+3. Washington and Idaho Release
+4. Additional state by state Release
 
 Assuredly, we will have lots of work in each of these phases and we'll break these down into bite size work increments. 
 
