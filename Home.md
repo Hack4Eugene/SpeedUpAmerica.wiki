@@ -9,9 +9,7 @@ Check out the menu to the right, particularly the "Before You Start" section for
 
 If you are a contributor to this project and encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible. 
 
-We do have some organization outside of GH in terms of issue priority and phasing -- if you'd like more information about that, please contact us or message below for links to our slack and any other avenues of communication we may have. 
-
-
+If you'd like more information or would just like to say hello, please find us on slack https://communityinviter.com/apps/hack4cause/inviter
 
 # About
 It is easy to speculate about what areas of our community have slow internet access, but without the data, it’s nearly impossible to know who is getting good, reliable service and where opportunities exist for improvement. Accurate information on the availability of Internet Service Providers, actual prices paid, and real speeds received is very hard to come by. There is a lack of real data and information about underserved areas. This is where communities in Oregon and throughout the nation need help.
