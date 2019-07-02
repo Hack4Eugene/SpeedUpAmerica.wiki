@@ -5,7 +5,7 @@ M-Lab controls free Google BigQuery access using membership of our Discuss Googl
 
 Every ticket has unique labels to help new developers contribute to the project:
 `Good First Issue` `Enhancement` `Help Wanted` `Bug` `Urgent` `Technical Debt`.
-Please see the [Dropbox - GitHub Tickets](https://paper.dropbox.com/doc/SpeedUpAmerica-Vector-Tilesets--AgIJ7FpXURlWUEDt8fwbzrsQAg-LKoxlUFlO2hCZycbjFaz5) document for an ordered and detailed list of tickets.
+Please see the [Dropbox - GitHub Tickets](https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgOVnWnWR_h64MBKAy7xPQrkAg-cVE5rWVEqKfjk5HYUuHzN) document for an ordered and detailed list of tickets.
 
 # Roadwork Map
 We outline four phases of development:
