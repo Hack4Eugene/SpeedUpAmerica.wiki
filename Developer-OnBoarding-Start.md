@@ -3,7 +3,7 @@ The following document details the development of SpeedUpAmerica(SUA).
 
 M-Lab controls free Google BigQuery access using membership of our Discuss Google Group. Any user account subscribed to that should be able to query the M-Lab dataset / table: `measurement-lab.release.ndt`. If devs want to use GCP service accounts, M-Lab can subscribe them to the group manually.
 
-Every ticket has unique labels to help new developers contribute to the project:
+Every GitHub issue/ticket has unique labels to help new developers contribute to the project:
 `Good First Issue` `Enhancement` `Help Wanted` `Bug` `Urgent` `Technical Debt`.
 Please see the [Dropbox - GitHub Tickets](https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgOVnWnWR_h64MBKAy7xPQrkAg-cVE5rWVEqKfjk5HYUuHzN) document for an ordered and detailed list of tickets.
 
