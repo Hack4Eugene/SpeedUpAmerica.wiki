@@ -23,14 +23,5 @@ The envisioned solution combines crowdsourced internet speed test results with a
 
 In the end, we believe this tool will give us the most accurate on the ground data about what is actually happening in terms of Internet connectivity across America. And, it can serve as a starting point for conversations between neighbors, elected officials, and Internet service providers. 
  
-The goal of this project is to increase awareness of inequities in speed and quality of internet provided to everyone in the US. If you have questions about anything, please join the conversation. We very much appreciate any feedback, help, or conversation. 
-
-We plan on working on this project in four phases:
-
-1. Lane County Release (COMPLETED)
-2. Oregon Release (COMPLETED)
-3. WE ARE HERE >> Washington and Idaho Release 
-4. Additional state by state Release
-
-Assuredly, we will have lots of work in each of these phases and we'll break these down into bite size work increments. 
+The goal of this project is to increase awareness of inequities in speed and quality of internet provided to everyone in the US. If you have questions about anything, please join the conversation. We very much appreciate any feedback, help, or conversation.
 
