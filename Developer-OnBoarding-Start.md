@@ -43,5 +43,3 @@ Send a message on the `#speedupamerica` channel on Slack and include a link your
 
 [Measurement Lab NDT](https://www.measurementlab.net/tests/ndt/) - measurement tool for speed tests 
 * [Big Query QuickStart](https://www.measurementlab.net/data/bq/quickstart/) 
-
-[IP Info](https://ipinfo.io) - ASN lookup and mobile identification service
