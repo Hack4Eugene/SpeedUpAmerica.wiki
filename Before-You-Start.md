@@ -7,7 +7,7 @@ First this, thank you for wanting to help on this project and bringing your skil
 
 SpeedUpAmerica aims to provide on the ground truth about the Internet in America. Our national broadband map provides transparency: real Internet speeds received, actual prices paid, and level of service experienced.
 
-## Set up
+## Technology Stack
 
 The project is set up using a multiple technologies. These are subject to change. In contributing we hope you are familiar or willing to be familiar with some the following:
 
