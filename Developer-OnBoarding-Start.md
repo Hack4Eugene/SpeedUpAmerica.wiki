@@ -28,7 +28,7 @@ We're glad to have all experience levels to help with the project. You're here b
 
 1. [README - Setup](https://github.com/Hack4Eugene/SpeedUpAmerica#setup) - How do I run the code?
 2. [GitHub Issues](https://github.com/Hack4Eugene/SpeedUpAmerica/issues) - What could I code?
-3. [Hack4Cause - SpeedUpAmerica](https://hack4cause.slack.com) - Who do I talk to about my code?
+3. [Slack #SpeedUpAmerica Channel](https://communityinviter.com/apps/hack4cause/inviter) - Who do I talk to about my code?
 
 **DISCLAIMER: All of our code is code-reviewed by trusted developers. After a code-review, you'll be able to merge your code into production (even our most experienced developers have code reviews). [https://speedupamerica.com](https://speedupamerica.com)
 Send a message on the `#speedupamerica` channel on Slack and include a link your GitHub PR and a developer will help.**
