@@ -4,13 +4,13 @@ SpeedUpAmerica aims to provide on the ground truth about the Internet in America
 
 # Getting Started
 
-We've very excited for you to get started, but before you do, [**please read this primer first**.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Before-You-Start) That information that will help you ramp up, get into the code, and get working quickly. You can also see the live site at [https://speedupamerica.com](https://speedupamerica.com) 
+1. We've very excited for you to get started, but before you do, [**please read this primer first**.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Before-You-Start) That information that will help you ramp up, get into the code, and get working quickly. You can also see the live site at [https://speedupamerica.com](https://speedupamerica.com) 
 
-Now that you've read the primer, please follow the [Developer OnBoarding Guide](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Developer-OnBoarding-Guide).
+2. Now that you've read the primer, please follow the [Developer OnBoarding Guide](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Developer-OnBoarding-Guide).
 
-Want to use Docker for Windows? We've got [a guide for that as well right here.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Docker-for-Windows).
+3. Want to use Docker for Windows? We've got [a guide for that as well right here.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Docker-for-Windows).
 
-_If you encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible. _
+_If you encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible._
 
 If you'd like more information or would just like to say hello, please find us on slack: https://communityinviter.com/apps/hack4cause/inviter
 
