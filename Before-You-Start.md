@@ -26,7 +26,7 @@ Review the CONTRIBUTING [doc](https://github.com/Hack4Eugene/SpeedUpAmerica/blob
 
 It is important to know a few things about this project.
 
-1. This project is team first. Here are the [issues that are prioritized to be worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues). Contributors should be ready to work with a team. If you are looking to explore on your own please fork, but understand the team can't really help you with your fork.
+1. This project is team first. Here are the [issues that are prioritized to be worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues). Contributors should be ready to work with the team.
 
 3. Understand the milestones. While things like rebuilds and refactors are great, if they are not in the current milestone it might not be time for those or other features yet.
 
