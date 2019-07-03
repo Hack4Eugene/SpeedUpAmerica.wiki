@@ -7,7 +7,7 @@ Every GitHub issue/ticket has unique labels to help new developers contribute to
 `Good First Issue` `Enhancement` `Help Wanted` `Bug` `Urgent` `Technical Debt`.
 Please see the [Dropbox - GitHub Tickets](https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgOVnWnWR_h64MBKAy7xPQrkAg-cVE5rWVEqKfjk5HYUuHzN) document for an ordered list of tickets that are in the pipeline to be moved over to GitHub Issues when they are ready to be worked on.
 
-# Getting Started
+# Let's Code!
 We're glad to have all experience levels to help with the project. You're here because you're looking to improve your development skills and/or have been affected by poor internet speed coverage. 
 
 1. [README - Setup](https://github.com/Hack4Eugene/SpeedUpAmerica#setup) - How do I run the code?
