@@ -10,9 +10,9 @@ SpeedUpAmerica aims to provide on the ground truth about the Internet in America
 
 3. Want to use Docker for Windows? We've got [a guide for that as well right here.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Docker-for-Windows).
 
-_If you encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible._
-
 If you'd like more information or would just like to say hello, please find us on slack: https://communityinviter.com/apps/hack4cause/inviter
+
+_If you encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible._
 
 # About
 It is easy to speculate about what areas of our community have slow internet access, but without the data, it’s nearly impossible to know who is getting good, reliable service and where opportunities exist for improvement. Accurate information on the availability of Internet Service Providers, actual prices paid, and real speeds received is very hard to come by. There is a lack of real data and information about underserved areas. This is where communities in Oregon and throughout the nation need help.
