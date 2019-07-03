@@ -5,7 +5,7 @@ M-Lab controls free Google BigQuery access using membership of our Discuss Googl
 
 Every GitHub issue/ticket has unique labels to help new developers contribute to the project:
 `Good First Issue` `Enhancement` `Help Wanted` `Bug` `Urgent` `Technical Debt`.
-Please see the [Dropbox - GitHub Tickets](https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgOVnWnWR_h64MBKAy7xPQrkAg-cVE5rWVEqKfjk5HYUuHzN) document for an ordered and detailed list of tickets that are in the pipeline to be moved over to GitHub Issues.
+Please see the [Dropbox - GitHub Tickets](https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgOVnWnWR_h64MBKAy7xPQrkAg-cVE5rWVEqKfjk5HYUuHzN) document for an ordered list of tickets that are in the pipeline to be moved over to GitHub Issues when they are ready to be worked on.
 
 # Roadwork Map
 We outline four phases of development:
