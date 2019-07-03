@@ -28,7 +28,7 @@ It is important to know a few things about this project.
 
 1. This project is team first. Here are the [issues that are prioritized to be worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues). Contributors should be ready to work with the team.
 
-3. Understand the milestones. While things like rebuilds and refactors are great, if they are not in the current milestone it might not be time for those or other features yet.
+3. [Understand the roadmap](https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--AgPgKuP~Xqgjzv9~pjQ442~dAg-i3HsHg4UYWjHzXm2hvn62). While things like rebuilds and refactors are great, it's not always the right time for those or other features yet.
 
 4. Open [a new issue](https://github.com/Hack4Eugene/SpeedUpAmerica/issues/new/choose). Should there be a great feature this project needs please open a detailed issue. This can be then added to a milestone.
 
