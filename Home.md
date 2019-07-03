@@ -4,7 +4,7 @@ SpeedUpAmerica aims to provide on the ground truth about the Internet in America
 
 # Getting Started
 
-1. We are very excited for you to get started, but before you do, [**please read this primer first**.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Before-You-Start) That information that will help you ramp up, get into the code, and get working quickly. You can also see the live site at [https://speedupamerica.com](https://speedupamerica.com) 
+1. We are very excited for you to join the project, but before you do, [**please read this primer first**.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Before-You-Start) That information that will help you ramp up, get into the code, and get working quickly. You can also see the live site at [https://speedupamerica.com](https://speedupamerica.com) 
 
 2. Now that you've read the primer, please follow the [Developer OnBoarding Guide](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Developer-OnBoarding-Guide).
 
