@@ -1,7 +1,7 @@
 
 ## Thank You!!!
 
-First this, thank you for wanting to help on this project and bringing your skills to support it. We're a grass-roots group of developers and community do-gooders primarily based in Eugene, Oregon. Please read the contribution document before opening issues or pull requests.
+First this, thank you for wanting to help on this project and bringing your skills to support it. We're a grass-roots group of developers and community do-gooders primarily based in Eugene, Oregon.
 
 ## About
 
