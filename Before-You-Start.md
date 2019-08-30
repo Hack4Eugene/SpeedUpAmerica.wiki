@@ -39,14 +39,17 @@ It is important to know a few things about this project.
 
 What are story points??
 
-Story points are a unit of measure for expressing an estimate of the overall effort that will be required to fully implement a product backlog item or any other piece of work.
+Story points are a unit of measure for expressing an estimate of the overall effort that will be required to fully implement a product backlog item or any other piece of work. Currently the SUA pays $100 per story point earned.
 
-* One ticket at a time maximum per person (not all tickets will have story points)
+Friendly rules of engagement:
+* One Githup ticket at a time maximum per person (not all tickets will have story points)
 * Tickets taken for points should be completed in 7 days.
-* 1 story point = $100
-* If you earn $600 or more, a 1099 will be issued.
 
+With SUA's move to have a formal fiscal agent relationship with US Ignite, there is a need to standardize our developer payout process.
 
+Those wishing to receive $100 per story point earned will need to submit a signed W-9 (just need to submit this once to matt.sayre@techoregon.org) - https://www.irs.gov/pub/irs-pdf/fw9.pdf
+
+Then monthly, submit a simple invoice with the following information on it to matt.sayre@techoregon.org: payee name and snail mail address to send the check to, email address, an invoice number, date of invoice, billing period, Net 30 day terms, total due on invoice, description of services (cut and paste Github issue), accounting of story points/hours, and cumulative amount invoiced.
 
 ### Various Reference Links
 
