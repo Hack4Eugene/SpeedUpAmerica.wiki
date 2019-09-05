@@ -70,7 +70,7 @@ Windows Command Prompt
 Making sure your able to view the web app on your local machine. 
 * Bring your toolbox window and copy the IP address that it produced. 
 * Open a new tab on your browser and paste/type in `www.http://PASTE.YOUR.IP.ADDRESS:3000`
-If there are any errors within the Toolbox or the web app does not populate, please refer to the readme file in the SpeedUpAmerica github repository. These instructions are to just get docker running on your machine.
+If there are any errors within the Toolbox or the web app does not populate, please refer to the readme file in the SpeedUpAmerica github repository. These instructions are to get docker running on your machine.
 
 ***Here are some very useful links:***
 * [https://docs.docker.com/toolbox/faqs/troubleshoot/](https://docs.docker.com/toolbox/faqs/troubleshoot/)
