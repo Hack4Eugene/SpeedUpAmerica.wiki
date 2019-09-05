@@ -39,7 +39,6 @@ Download the Docker Toolbox. This will come with the Toolbox, Kitematic (alpha),
 ***Step Three:***
 Restart your machine. Setting up your VM
 * Right click and open both the Oracle VM VirtualBox and the Docker Quickstart Terminal as ADMINISTRATOR
-* If you’re like me, nothing works due to an IP issue, which is one of the most common issues from this download
 * In the Oracle VM right click the profile titled `default` located under the Tool header and remove it. If anything pops up just okay it. The profile will not work and will default auto re-populate each time the VM is opened without a profile. (You won't lose anything important by doing this)  
 * After the profile has been removed, click on the `File` drop down located at the top left of the window. 
 * Click on `Check For Updates…`  
