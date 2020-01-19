@@ -47,9 +47,9 @@ Friendly rules of engagement:
 
 With SUA's move to have a formal fiscal agent relationship with US Ignite, there is a need to standardize our developer payout process.
 
-Those wishing to receive $100 per story point earned will need to submit a signed W-9 (just need to submit this once to matt.sayre@techoregon.org) - https://www.irs.gov/pub/irs-pdf/fw9.pdf
+Those wishing to receive $100 per story point earned will need to submit a signed W-9 (just need to submit this once to matt@mattsayre.com) - https://www.irs.gov/pub/irs-pdf/fw9.pdf
 
-Then monthly, submit a simple invoice with the following information on it to matt.sayre@techoregon.org: payee name and snail mail address to send the check to, email address, an invoice number, date of invoice, billing period, Net 30 day terms, total due on invoice, description of services (cut and paste Github issue), accounting of story points/hours, and cumulative amount invoiced.
+Then monthly, submit a simple invoice with the following information on it to matt@mattsayre.com: payee name and snail mail address to send the check to, email address, an invoice number, date of invoice, billing period, Net 30 day terms, total due on invoice, description of services (cut and paste Github issue), accounting of story points/hours, and cumulative amount invoiced.
 
 ### Various Reference Links
 
