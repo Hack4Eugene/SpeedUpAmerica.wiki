@@ -28,7 +28,7 @@ It is important to know a few things about this project.
 
 1. This project is team first. Here are the [issues that are prioritized to be worked on](https://github.com/Hack4Eugene/SpeedUpAmerica/issues). Contributors should be ready to work with the team.
 
-3. [Understand the roadmap](https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--AgPgKuP~Xqgjzv9~pjQ442~dAg-i3HsHg4UYWjHzXm2hvn62). While things like rebuilds and refactors are great, it's not always the right time for those or other features yet.
+3. [Understand the roadmap](https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--BGL1BdAX26k6a866Q4vjx4R9AQ-PFD8XrbzgcO3mSBIhriVw). While things like rebuilds and refactors are great, it's not always the right time for those or other features yet.
 
 4. Open [a new issue](https://github.com/Hack4Eugene/SpeedUpAmerica/issues/new/choose). Should there be a great feature this project needs please open a detailed issue. This can be then added to a milestone.
 
@@ -53,11 +53,11 @@ Then monthly, submit a simple invoice with the following information on it to ma
 
 ### Various Reference Links
 
-* A high level technology roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--AgGU0KS7_xczJfUJaK2qWlFWAg-i3HsHg4UYWjHzXm2hvn62
+* A high level technology roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Moving-Forward--BGL1BdAX26k6a866Q4vjx4R9AQ-PFD8XrbzgcO3mSBIhriVw
 
-* More granular feature roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--AgHuqwDQE_~LldpRU14XGZt2Ag-cVE5rWVEqKfjk5HYUuHzN
+* More granular feature roadmap https://paper.dropbox.com/doc/SpeedUpAmerica-Tickets--BGI3X1mf1tEvdizvyKerO6qcAQ-cjTRSlkJ8d4Okkcl4q2cn
 
-* Infrastructure overview https://paper.dropbox.com/doc/SpeedUpAmerica-Infrastructure--AgH4n7AoAjWIVPWBG5lD8qcaAg-q14UbYbhzyEM6mqaiN05d
+* Infrastructure overview https://paper.dropbox.com/doc/SpeedUpAmerica-Infrastructure--BGLCOBpFN9u24i3jawPzFH2HAQ-zTnN41wKf4XeLXP1PFWWA
 
 * SpeedUpAmerica is on Linkedin https://www.linkedin.com/company/speed-up-america/about/
 
