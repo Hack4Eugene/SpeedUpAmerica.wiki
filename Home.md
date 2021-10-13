@@ -10,7 +10,7 @@ SpeedUpAmerica aims to provide on the ground truth about the Internet in America
 
 3. Want to use Docker for Windows? We've got [a guide for that as well right here.](https://github.com/Hack4Eugene/SpeedUpAmerica/wiki/Docker-for-Windows).
 
-If you'd like more information or would just like to say hello, please find us on the [Hack for a Cause Slack](https://communityinviter.com/apps/hack4cause/inviter) server in the `#speed-up-america` channel.
+If you'd like more information or would just like to say hello, please find us on the [Eugene Tech slack](Eugslack.com) server in the `#proj-speed-up-america` channel.
 
 _If you encounter an undocumented process that may need to be repeated by another contributor, please document it! Let's make life easy for everyone to move forward as quickly as possible._
 
